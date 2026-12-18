@@ -1,12 +1,7 @@
 ---
 name: ai-startup-idea-generator
-description: "Generate and score startup ideas using pain-point validation, market sizing, and MVP experiments. Khám phá và chấm điểm ý tưởng khởi nghiệp theo nỗi đau thị trường và kế hoạch thử nghiệm MVP."
-metadata:
-  title: "AI Startup Idea Generator"
-  group: "Global Bilingual"
-  target_users: "Founders, Entrepreneurs / Người khởi nghiệp, Nhà sáng lập"
-  menu_categories: ["Business", "New Skills"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Startup Idea Generator: Generate and score startup ideas using pain-point validation, market sizing, and MVP experiments. Khám phá và chấm điểm ý tưởng khởi nghiệp theo nỗi đau thị trường và kế hoạch thử nghiệm MVP.
 ---
 
 # AI Startup Idea Generator
