@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-startup-idea-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Generate and score startup ideas using pain-point validation, market sizing, and MVP experiments. Khám phá và chấm điểm ý tưởng khởi nghiệp theo nỗi đau thị trường và kế hoạch thử nghiệm MVP. Target: Founders, Entrepreneurs / Người khởi nghiệp, Nhà sáng lập.",
+  "description": "Generate and score startup ideas using pain-point validation, market sizing, and MVP | Khám phá và chấm điểm ý tưởng khởi nghiệp theo nỗi đau thị trường và kế hoạch thử nghiệm MVP",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Brainstorm or narrow down startup, SaaS, AI, or side-hustle business ideas around a specific industry, skill set, or budget",
